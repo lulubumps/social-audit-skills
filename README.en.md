@@ -38,6 +38,8 @@ Set a goal and a time window. Record links, formats, and metrics with their sour
 
 The pilot documents two recent posts from a secondary source. The protocol proposes four weeks of tracking and compares Reels at the same age after publication.
 
+The case studies use public posts and data from public figures for testing and illustration. The skill’s methodology, operation, and recommendations are independent of the people selected. Including a profile does not imply affiliation, collaboration, or endorsement.
+
 ## License
 
 The project is distributed under the MIT License. [MIT](LICENSE).

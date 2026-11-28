@@ -38,6 +38,8 @@ Définissez un objectif et une période. Relevez les liens, les formats et les i
 
 Le pilote documente deux publications récentes à partir d’une source secondaire. Le protocole prévoit quatre semaines de suivi et compare les Reels au même délai après publication.
 
+Les études de cas utilisent des publications et des données publiques de personnalités publiques à des fins de test et d’illustration. La méthode, le fonctionnement et les recommandations de la skill restent indépendants des personnes choisies. L’inclusion d’un profil n’implique aucune affiliation, collaboration ni approbation.
+
 ## Licence
 
 Le projet est distribué sous licence MIT. [MIT](LICENSE).

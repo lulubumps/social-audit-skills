@@ -38,6 +38,8 @@ Defina o objetivo e o período. Registre links, formatos e métricas com fonte e
 
 O piloto documenta duas publicações recentes de uma fonte secundária. O protocolo propõe quatro semanas de acompanhamento e compara Reels com o mesmo tempo desde a publicação.
 
+Os estudos de caso usam publicações e dados públicos de figuras públicas para testes e demonstrações. A metodologia, o funcionamento e as recomendações da skill são independentes das pessoas selecionadas. A inclusão de um perfil não implica vínculo, colaboração ou endosso.
+
 ## Licença
 
 O projeto é distribuído sob a licença MIT. [MIT](LICENSE).

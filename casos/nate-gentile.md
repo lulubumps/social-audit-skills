@@ -2,6 +2,8 @@
 
 Perfil: [@nategentile7](https://www.instagram.com/nategentile7/). Línea base documental preparada el 28 de noviembre de 2026. Objetivo: comprobar qué comparaciones permite una auditoría pública de contenido en español.
 
+Los casos de estudio usan publicaciones y datos públicos de figuras públicas con fines de prueba e ilustración. La metodología, el funcionamiento y las recomendaciones de la skill son independientes de las personas elegidas. La inclusión de un perfil no implica afiliación, colaboración ni respaldo.
+
 ## Evidencia inicial
 
 | Publicación de Instagram | Fecha reportada | Me gusta reportados al 23 de noviembre | Tema descrito |
