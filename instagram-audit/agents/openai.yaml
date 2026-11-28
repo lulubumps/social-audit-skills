@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditoría de Instagram"
+  short_description: "Audita perfiles, contenidos y métricas de Instagram"
+  default_prompt: "Usa $instagram-audit para revisar este perfil de Instagram y proponer un experimento medible."
