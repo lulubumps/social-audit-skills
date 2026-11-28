@@ -11,3 +11,7 @@ description: Audita perfiles de Instagram, analiza Reels, carruseles y publicaci
 4. Verifica las recomendaciones técnicas en documentación oficial actual. Para estudios o benchmarks, cita fecha, muestra, método, métrica y limitaciones. Presenta como hipótesis los patrones que solo tengan respaldo descriptivo.
 5. Entrega un resumen, la muestra, los límites de evidencia, hasta tres acciones priorizadas y un experimento de dos semanas con métrica, comparación y criterio de decisión. Si faltan datos, indica cuáles permitirían evaluar la hipótesis y ofrece una comparación con los datos disponibles.
 6. En un seguimiento, conserva la regla de muestreo y añade una captura fechada. Revisa cambios sobre publicaciones comparables y deja una nota cuando la evidencia justifique modificar estas instrucciones.
+
+## Subagentes en Codex
+
+Si el proyecto dispone de los agentes en `.codex/agents/`, ejecuta `instagram-evidence` e `instagram-research` en paralelo. Pasa sus resultados verificados a `instagram-experiments` y pide una revisión independiente a `instagram-review` antes de entregar o publicar. El agente principal decide qué se incorpora, y es el único que puede escribir con autorización. Si no están disponibles, sigue el flujo de forma secuencial.

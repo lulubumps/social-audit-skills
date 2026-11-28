@@ -16,6 +16,10 @@
 
 <a id="install"></a>
 
+## Subagentes en Codex
+
+Desde el repositorio, `$instagram-audit` puede delegar la verificación de evidencia, la investigación, el diseño de experimentos y la revisión independiente a los cuatro [subagentes del proyecto](.codex/agents/). El agente principal integra los resultados.
+
 ## Instalación
 
 Si ya tienes la skill instalada, invócala con `$instagram-audit`. En un proyecto local, copia la carpeta `instagram-audit/` a `.agents/skills/` y abre el proyecto en Codex.
@@ -39,6 +43,7 @@ Define el objetivo y el periodo. Registra enlaces, formatos y métricas con su f
 - [Nate Gentile](casos/nate-gentile.md)
 - [Erik Taveras](casos/erik-taveras.md)
 - [Sherezade](casos/sherezade.md)
+- [Registro del seguimiento](casos/seguimiento.md)
 
 El piloto documenta dos publicaciones recientes a partir de una fuente secundaria. El protocolo propone cuatro semanas de seguimiento y compara Reels a la misma edad de publicación.
 

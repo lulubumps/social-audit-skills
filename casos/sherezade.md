@@ -9,3 +9,7 @@ Una [vista indexada del perfil](https://www.pixnoy.com/profile/sherezademr/) mue
 ## Seguimiento
 
 Buscar publicaciones con enlace y fecha verificables. Registrar formato, tema y métricas visibles cuando estén disponibles. Mantener la actividad como pendiente hasta que exista evidencia fechada.
+
+## Observación del 28 de noviembre de 2026
+
+El [directorio público de Sherezade](https://linktr.ee/SherezadeMR) confirma el vínculo con su cuenta de Instagram y su enfoque personal y científico. La fecha de las publicaciones recientes en Instagram sigue pendiente.

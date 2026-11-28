@@ -20,3 +20,7 @@ Ambas piezas prueban la disponibilidad de una muestra reciente. Al momento de la
 Durante cuatro semanas, revisar las publicaciones nuevas una vez por semana. Registrar enlace, fecha, tema, formato y señales públicas disponibles. Intentar capturar Reels a los siete días de publicados. Si no se dispone de esa captura, conservar la edad real y evitar mezclarla con el grupo comparable.
 
 Hipótesis para una cuenta propia: probar dos tipos de apertura en Reels de una misma serie durante dos semanas. Si hay Insights, comparar medianas de alcance a no seguidores a los siete días. Si solo hay datos públicos, comparar medianas de reproducciones y tratar el resultado como descriptivo. Considerar prometedora una apertura si supera a la otra en ambas semanas con al menos dos piezas por variante y semana. Documentar casos sin muestra suficiente.
+
+## Enlaces de la muestra inicial
+
+La fuente secundaria atribuye el anuncio a [esta publicación de Instagram](https://www.instagram.com/p/DfnAsthR1oe/) y la degustación a [esta publicación de Instagram](https://www.instagram.com/p/DgAMyBMDtDS/). La misma fuente muestra reproducciones de la degustación en TikTok. Esas reproducciones pertenecen a TikTok y quedan fuera de la comparación de Instagram.

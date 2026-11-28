@@ -9,3 +9,7 @@ El [media kit](https://eriktaveras.com/media-kit) presenta métricas agregadas d
 ## Seguimiento
 
 Registrar enlaces, fechas y métricas visibles por pieza cuando estén disponibles. Marcar las colaboraciones identificadas y comparar Reels del mismo formato y a una antigüedad similar. Conservar los agregados del media kit como contexto del perfil.
+
+## Observación del 28 de noviembre de 2026
+
+La [página de colaboraciones](https://eriktaveras.com/marcas) vincula dos Reels: [GMKtec EVO-X2](https://www.instagram.com/reel/Dd7afHeOdAC/) y [Genspark](https://www.instagram.com/reel/Dba2PRXOH0k/). La fuente autodeclarada muestra aproximadamente 45,2 mil y 44,3 mil vistas de Instagram al 23 de noviembre, respectivamente. Fecha de publicación y antigüedad: ND. La página también indica difusión en Facebook. Estas piezas ilustran cómo registrar plataforma y corte sin declarar un Reel ganador.
