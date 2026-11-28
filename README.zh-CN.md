@@ -34,7 +34,11 @@
 
 <a id="pilot"></a>
 
-## 试点案例
+## 公开案例
+
+- [Nate Gentile](casos/nate-gentile.md)
+- [Erik Taveras](casos/erik-taveras.md)
+- [Sherezade](casos/sherezade.md)
 
 试点根据二手来源记录了两条近期帖子。流程建议跟踪四周，并在发布后相同的时间点比较 Reels。
 
@@ -43,3 +47,5 @@
 ## 许可证
 
 本项目按 MIT 许可证发布。 [MIT](LICENSE).
+
+**免费下载。** Instagram Audit 官方版本在此仓库免费提供。该技能不出售，也没有收费计划。如果有人就技能本身向你收费，请向卖家申请退款。MIT 许可证允许使用、修改和再分发，包括商业用途，但须保留版权声明和许可证文本。

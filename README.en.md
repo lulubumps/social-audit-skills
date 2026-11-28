@@ -34,7 +34,11 @@ Set a goal and a time window. Record links, formats, and metrics with their sour
 
 <a id="pilot"></a>
 
-## Pilot case
+## Public case studies
+
+- [Nate Gentile](casos/nate-gentile.md)
+- [Erik Taveras](casos/erik-taveras.md)
+- [Sherezade](casos/sherezade.md)
 
 The pilot documents two recent posts from a secondary source. The protocol proposes four weeks of tracking and compares Reels at the same age after publication.
 
@@ -43,3 +47,5 @@ The case studies use public posts and data from public figures for testing and i
 ## License
 
 The project is distributed under the MIT License. [MIT](LICENSE).
+
+**Free download.** The official version of Instagram Audit is available free in this repository. It is not offered for sale, and there are no plans to charge for the skill. If someone charged you for the skill itself, request a refund from the seller. The MIT License permits use, modification, and redistribution, including commercial use, with the copyright and license notices retained.

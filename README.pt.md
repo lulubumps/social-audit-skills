@@ -34,7 +34,11 @@ Defina o objetivo e o período. Registre links, formatos e métricas com fonte e
 
 <a id="pilot"></a>
 
-## Caso piloto
+## Casos públicos
+
+- [Nate Gentile](casos/nate-gentile.md)
+- [Erik Taveras](casos/erik-taveras.md)
+- [Sherezade](casos/sherezade.md)
 
 O piloto documenta duas publicações recentes de uma fonte secundária. O protocolo propõe quatro semanas de acompanhamento e compara Reels com o mesmo tempo desde a publicação.
 
@@ -43,3 +47,5 @@ Os estudos de caso usam publicações e dados públicos de figuras públicas par
 ## Licença
 
 O projeto é distribuído sob a licença MIT. [MIT](LICENSE).
+
+**Download gratuito.** A versão oficial do Instagram Audit está disponível gratuitamente neste repositório. A skill não está à venda e não há planos de cobrar por ela. Se alguém cobrou pela própria skill, peça o reembolso a quem a vendeu. A licença MIT permite uso, modificação e redistribuição, inclusive comercial, com os avisos de copyright e licença preservados.
